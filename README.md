@@ -63,3 +63,17 @@ The Android application was developed using Kotlin and Jetpack Compose, with Cam
 3. Optimising model inference for different Android devices.
 4. Further development of image analysis, video analysis and detection analytics.
 
+## Application Screenshots
+
+### Splash Screen
+![HazardX Splash Screen](screenshots/home%20page.jpeg)
+
+### Sign In Screen
+![HazardX Sign In](screenshots/sign%20in%20page.jpeg)
+
+### Home Dashboard
+![HazardX Dashboard](screenshots/dashboard.jpg)
+
+### Detection History
+![HazardX Detection History](screenshots/detection%20history.jpg)
+
